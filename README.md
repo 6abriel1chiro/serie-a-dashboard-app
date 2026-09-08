@@ -60,20 +60,7 @@ A modern web application for analyzing and visualizing Italian football (soccer)
    ```
    Open [http://localhost:5173](http://localhost:5173) to view it in your browser.
 
-2. **Production Build**
-   ```bash
-   npm run build
-   # or
-   yarn build
-   ```
-   This will create a `dist` folder with the production build.
-
-3. **Preview Production Build**
-   ```bash
-   npm run preview
-   # or
-   yarn preview
-   ```
+live in https://6abriel1chiro.github.io/serie-a-dashboard-app/
 
 ## Project Structure
 
